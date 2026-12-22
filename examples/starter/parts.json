@@ -1,0 +1,7 @@
+{
+  "note": "Name the parts you want to click on. Times are seconds. The build turns them into frames.",
+  "script": [],
+  "parts": [
+    { "id": "shot:opening", "kind": "shot", "label": "Opening", "from": 0, "to": 2 }
+  ]
+}

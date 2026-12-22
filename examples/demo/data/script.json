@@ -1,0 +1,11 @@
+{
+  "fps": 30, "w": 540, "h": 960, "endHoldS": 1,
+  "music": { "file": "audio/music.wav", "gain": 0.35, "startS": 0 },
+  "captions": { "font": "Inter Black", "sizePx": 40, "color": "#ffffff", "keyColor": "#ffd166", "y": 0.78, "animation": "pop" },
+  "lines": [
+    { "n": 1, "text": "Every video starts with one idea.", "gapS": 0.3, "shot": "idea", "title": "1. IDEA" },
+    { "n": 2, "text": "Then you write the words, line by line.", "gapS": 0.25, "shot": "script", "title": "2. SCRIPT" },
+    { "n": 3, "text": "Each line gets its own picture.", "gapS": 0.25, "shot": "picture", "title": "3. PICTURE" },
+    { "n": 4, "text": "Sound goes on last, and you are done.", "gapS": 0.25, "shot": "sound", "title": "4. SOUND" }
+  ]
+}

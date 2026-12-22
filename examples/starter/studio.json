@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "id": "my-video",
+  "title": "My video",
+  "visibility": "private",
+  "commands": { "build": ["bun", "build.ts"] }
+}

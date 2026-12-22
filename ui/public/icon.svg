@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>AI Breakdown Studio</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27272a"/><stop offset="1" stop-color="#09090b"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M112 190 L318 108 L402 316 L196 400 Z" fill="none" stroke="#fbbf24" stroke-width="30" stroke-linejoin="round"/>
+  <path d="M214 178 L214 334 L342 256 Z" fill="#38bdf8" stroke="#38bdf8" stroke-width="18" stroke-linejoin="round"/>
+</svg>

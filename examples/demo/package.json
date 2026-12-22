@@ -1,0 +1,1 @@
+{ "name": "studio-demo-project", "private": true, "type": "module", "scripts": { "build": "bun src/build.ts", "assets": "bun src/assets.ts" }, "dependencies": { "@fontsource/inter": "^5.2.0", "@napi-rs/canvas": "^1.2.1" } }

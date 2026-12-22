@@ -1,0 +1,18 @@
+# Install: cp scripts/ai-video-studio.service ~/.config/systemd/user/ && systemctl --user daemon-reload && systemctl --user enable --now ai-video-studio
+[Unit]
+Description=AI Breakdown Studio (127.0.0.1:4481)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/ai-video-studio
+# env -i: only these variables reach the server and the agents it starts (the user session holds SSH and desktop variables)
+ExecStart=/usr/bin/env -i HOME=%h LANG=C.UTF-8 PATH=%h/.bun/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin %h/ai-video-studio/scripts/studio.sh run
+Restart=on-failure
+RestartSec=5
+KillMode=mixed
+TimeoutStopSec=20
+UMask=0077
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,10 @@
+{
+  "models": [
+    { "id": "claude-opus-5-6", "label": "Claude Opus 5.6", "kind": "claude-cli", "where": "cloud" },
+    { "id": "claude-sonnet-5-6", "label": "Claude Sonnet 5.6", "kind": "claude-cli", "where": "cloud" },
+    { "id": "claude-haiku-5-5", "label": "Claude Haiku 5.5", "kind": "claude-cli", "where": "cloud" },
+    { "id": "claude-fable-5-2", "label": "Claude Fable 5.2", "kind": "claude-cli", "where": "cloud" },
+    { "id": "local-llm", "label": "Local model", "kind": "openai", "where": "local", "url": "http://127.0.0.1:8000", "images": false },
+    { "id": "demo-voice", "label": "Demo voice (tones)", "kind": "voice", "where": "local" }
+  ]
+}

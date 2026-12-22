@@ -1,0 +1,14 @@
+{
+  "schema": 1, "videoId": "demo",
+  "nodes": [
+    { "id": "src:script", "layer": "source", "kind": "script", "title": "Script", "what": "The four spoken lines, the titles and the caption style.", "files": [{ "path": "data/script.json", "role": "data" }], "change": [{ "what": "Change the words or the order", "path": "data/script.json" }] },
+    { "id": "proc:voice", "layer": "process", "kind": "tts", "title": "Demo voice", "what": "Makes one tone per syllable. A real project calls its text-to-speech here.", "runs": { "local": true, "place": "cpu", "text": "On this computer" }, "files": [{ "path": "src/voice.ts", "role": "code" }], "change": [{ "what": "Use another voice", "path": "src/voice.ts" }], "rerun": "bun src/assets.ts" },
+    { "id": "proc:draw", "layer": "process", "kind": "code", "title": "Frame drawing", "what": "Draws each frame: the shot, the title and the caption.", "runs": { "local": true, "place": "cpu", "text": "On this computer" }, "files": [{ "path": "src/draw.ts", "role": "code" }], "change": [{ "what": "Change how a shot looks", "path": "src/draw.ts" }], "rerun": "bun src/build.ts" },
+    { "id": "proc:music", "layer": "process", "kind": "code", "title": "Demo music", "what": "Makes four soft chords from sine waves. A real project would use a song or a music model here.", "runs": { "local": true, "place": "cpu", "text": "On this computer" }, "files": [{ "path": "src/assets.ts", "role": "code" }], "change": [{ "what": "Change the chords", "path": "src/assets.ts" }], "rerun": "bun src/assets.ts" }
+  ],
+  "edges": [{ "source": "src:script", "target": "proc:voice", "kind": "feeds" }, { "source": "src:script", "target": "proc:draw", "kind": "feeds" },
+    { "source": "proc:draw", "target": "shot:idea", "kind": "makes" }, { "source": "proc:draw", "target": "shot:script", "kind": "makes" },
+    { "source": "proc:draw", "target": "shot:picture", "kind": "makes" }, { "source": "proc:draw", "target": "shot:sound", "kind": "makes" }],
+  "assets": { "@voice": { "by": ["proc:voice"], "how": "Made by src/voice.ts." }, "@captions": { "by": ["proc:draw"], "how": "Three words at a time, drawn by src/draw.ts." }, "@text": { "by": ["proc:draw"], "how": "One title per line, drawn by src/draw.ts." }, "@music": { "by": ["proc:music"], "how": "Four synthetic chords from src/assets.ts." } },
+  "gaps": []
+}
